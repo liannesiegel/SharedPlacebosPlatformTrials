@@ -1,6 +1,6 @@
 # PlatformTrials_SharedPlacebos
 
-Code for comparing three approaches to incorporating shared control participants when accounting for changing pooled treatment allocation ratios over time: (1) stratification by sub-trial after assigning each shared control to a single sub-trial; (2) stratification by treatment eligibility; and (3) weighting participants by the number of sub-trials to which they contributed data.
+Code for comparing three approaches to incorporating shared control participants when accounting for changing pooled treatment allocation ratios over time: (1) stratification by sub-trial after assigning each shared control to a single sub-trial; (2) stratification by treatment eligibility; and (3) weighting participants by the number of sub-trials to which they contributed data. The TICO/ACTIV-3 data are publicly available at: https://public-data.ccbr.umn.edu/.
 
 ## Files
 
